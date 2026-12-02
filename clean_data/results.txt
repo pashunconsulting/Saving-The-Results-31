@@ -1,0 +1,11 @@
+2020,Swimming,USA,Gold,10
+2020,Athletics,Jamaica,Silver,5
+2020,Gymnastics,China,Bronze,8
+2021,Swimming,Australia,Gold,7
+2021,Athletics,Kenya,Gold,3
+2019,Basketball,USA,Gold,1
+invalid_line_without_enough_parts
+2020,Cycling,France,Silver,4
+2018,Skiing,Norway,Gold,
+another,bad,line
+2022,Volleyball,Brazil,Bronze,2
